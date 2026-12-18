@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reverse Kingdoms</title>
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <img class="logo" src="img/logo.png" alt="Reverse Kingdoms">
+  <div class="card">
+    <p class="mark" id="mark">✔</p>
+    <p class="big" id="head"></p>
+    <p id="body" style="text-align:center"></p>
+    <p class="small" id="err"></p>
+  </div>
+</main>
+<script>
+// Google 로그인 결과 페이지. 서버 함수(auth-done)가 ?r=ok|taken|fail&e=까닭 을 붙여 이리로 보냄
+const T = {
+  ko: { ok: ["Google 계정 확인이 끝났습니다", "이 창을 닫고 게임으로 돌아가세요."],
+        taken: ["이 Google 계정에는 전에 쓰던 기록이 있습니다", "이 창을 닫고 게임으로 돌아가면, 그 기록으로 바꿀지 묻습니다."],
+        fail: ["연결하지 못했습니다", "게임으로 돌아가 다시 시도해 주세요."] },
+  en: { ok: ["Your Google account is confirmed", "Close this window and return to the game."],
+        taken: ["This Google account already has a save", "Close this window and return to the game. It will ask whether to switch to that save."],
+        fail: ["Could not connect", "Return to the game and try again."] },
+  zh_CN: { ok: ["Google 账号确认完成", "请关闭此窗口并回到游戏。"],
+           taken: ["这个 Google 账号里已有以前的存档", "关闭此窗口回到游戏后，会询问是否切换到那个存档。"],
+           fail: ["连接失败", "请回到游戏重试。"] },
+  zh_TW: { ok: ["Google 帳號確認完成", "請關閉此視窗並回到遊戲。"],
+           taken: ["這個 Google 帳號裡已有以前的存檔", "關閉此視窗回到遊戲後，會詢問是否切換到那個存檔。"],
+           fail: ["連線失敗", "請回到遊戲重試。"] },
+  ja: { ok: ["Googleアカウントの確認が完了しました", "このウィンドウを閉じて、ゲームに戻ってください。"],
+        taken: ["このGoogleアカウントには以前の記録があります", "このウィンドウを閉じてゲームに戻ると、その記録に切り替えるか確認します。"],
+        fail: ["接続できませんでした", "ゲームに戻って、もう一度お試しください。"] },
+};
+const q = new URLSearchParams(location.search);
+const nav = (navigator.language || "ko").toLowerCase();
+const lang = q.get("l") || (nav.startsWith("ko") ? "ko" : nav.startsWith("ja") ? "ja"
+  : nav.startsWith("zh") ? (/(tw|hk|mo|hant)/.test(nav) ? "zh_TW" : "zh_CN") : "en");
+const r = ["ok", "taken", "fail"].includes(q.get("r")) ? q.get("r") : "ok";
+const t = (T[lang] || T.en)[r];
+document.documentElement.lang = lang.replace("_", "-");
+document.getElementById("head").textContent = t[0];
+document.getElementById("body").textContent = t[1];
+const m = document.getElementById("mark");
+m.textContent = r === "ok" ? "✔" : r === "taken" ? "!" : "✖";
+m.className = "mark " + (r === "ok" ? "ok" : r === "taken" ? "warn" : "bad");
+document.getElementById("head").className = "big " + m.className.split(" ")[1];
+if (r === "fail" && q.get("e")) document.getElementById("err").textContent = q.get("e");
+</script>
+</body>
+</html>

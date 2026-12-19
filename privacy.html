@@ -9,43 +9,176 @@
 </head>
 <body>
 <main>
-  <a href="index.html"><img class="logo" src="img/logo.png" alt="Reverse Kingdoms"></a>
-  <div class="card">
-    <h1>개인정보처리방침</h1>
-    <p>시행일: [2027-00-00]<br>
-       운영자: TeamJ<br>
-       문의: [연락용 이메일]</p>
-
-    <h2>1. 모으는 정보</h2>
-    <table>
-      <tr><th>정보</th><th>언제</th><th>왜</th></tr>
-      <tr><td>게스트 계정 번호 (무작위로 만든 값)</td><td>처음 실행할 때</td><td>세이브, 랭킹, 친구 기능</td></tr>
-      <tr><td>Google 계정의 고유 번호와 이메일</td><td>Google 연동을 고를 때만</td><td>다른 기기에서도 같은 세이브를 쓰기 위해</td></tr>
-      <tr><td>플레이어 이름 (직접 정한 이름)</td><td>이름을 정할 때</td><td>랭킹과 대전 상대에게 보여 줌</td></tr>
-      <tr><td>게임 기록 (캠페인 진행, 덱, 랭킹 점수, 전적, 친구 목록)</td><td>게임을 할 때</td><td>세이브와 랭킹</td></tr>
-      <tr><td>폰 알림 주소(토큰)와 게임 언어</td><td>알림을 허락하고 로그인할 때</td><td>친구 신청·수락 알림을 보내기 위해</td></tr>
-      <tr><td>같은 와이파이 대전 때 기기의 내부 주소</td><td>같은 와이파이 대전을 할 때</td><td>두 기기를 잇기 위해 (서버에 저장하지 않음)</td></tr>
-    </table>
-    <p>실명, 전화번호, 위치, 연락처, 사진은 모으지 않습니다. 광고와 결제는 없습니다.</p>
-
-    <h2>2. 보관하는 곳과 기간</h2>
-    <p>Supabase(클라우드 데이터베이스) 서버에 보관합니다. 계정을 지우면 바로 삭제합니다. 로그아웃하면 그 폰의 알림 주소를 지웁니다.</p>
-
-    <h2>3. 다른 곳에 주는 정보</h2>
-    <p>법에 따른 요청이 아니면 다른 사람이나 회사에 주지 않습니다. 처리를 맡긴 곳:</p>
-    <ul>
-      <li>Supabase Inc. — 데이터 보관</li>
-      <li>Google — 로그인(Google 연동), 폰 알림(Firebase Cloud Messaging)</li>
-    </ul>
-
-    <h2>4. 지우기와 문의</h2>
-    <p>게임의 계정 화면에서 [계정 지우기]를 누르거나 위 문의 주소로 요청하면 서버의 모든 기록을 지웁니다.
-       폰 알림은 폰 설정에서 언제든 끌 수 있습니다. 만 14세 미만은 보호자의 동의를 받고 이용해 주세요.</p>
-
-    <h2>5. 바뀔 때</h2>
-    <p>이 방침이 바뀌면 이 페이지와 게임 안에서 알립니다.</p>
-  </div>
+  <a href="index.html" data-keep="index.html"><img class="logo" src="img/logo.png" alt="Reverse Kingdoms"></a>
+  <nav id="langs" aria-label="Language"></nav>
+  <section data-l="ko" lang="ko" data-title="개인정보처리방침 · Reverse Kingdoms">
+    <div class="card">
+      <h1>개인정보처리방침</h1>
+      <p>시행일: <span class="date">준비 중</span><br>
+         운영자: TeamJ<br>
+         문의: <span class="mail">준비 중</span></p>
+      <h2>1. 모으는 정보</h2>
+      <table>
+        <tr><th>정보</th><th>언제</th><th>왜</th></tr>
+        <tr><td>게스트 계정 번호 (무작위로 만든 값)</td><td>처음 실행할 때</td><td>세이브, 랭킹, 친구 기능</td></tr>
+        <tr><td>Google 계정의 고유 번호와 이메일</td><td>Google 연동을 고를 때만</td><td>다른 기기에서도 같은 세이브를 쓰기 위해</td></tr>
+        <tr><td>플레이어 이름 (직접 정한 이름)</td><td>이름을 정할 때</td><td>랭킹과 대전 상대에게 보여 줌</td></tr>
+        <tr><td>게임 기록 (캠페인 진행, 덱, 랭킹 점수, 전적, 친구 목록)</td><td>게임을 할 때</td><td>세이브와 랭킹</td></tr>
+        <tr><td>폰 알림 주소(토큰)와 게임 언어</td><td>알림을 허락하고 로그인할 때</td><td>친구 신청·수락 알림을 보내기 위해</td></tr>
+        <tr><td>같은 와이파이 대전 때 기기의 내부 주소</td><td>같은 와이파이 대전을 할 때</td><td>두 기기를 잇기 위해 (서버에 저장하지 않음)</td></tr>
+      </table>
+      <p>실명, 전화번호, 위치, 연락처, 사진은 모으지 않습니다. 광고와 결제는 없습니다.</p>
+      <h2>2. 보관하는 곳과 기간</h2>
+      <p>Supabase(클라우드 데이터베이스) 서버에 보관합니다. 계정을 지우면 바로 삭제합니다. 로그아웃하면 그 폰의 알림 주소를 지웁니다.</p>
+      <h2>3. 다른 곳에 주는 정보</h2>
+      <p>법에 따른 요청이 아니면 다른 사람이나 회사에 주지 않습니다. 처리를 맡긴 곳:</p>
+      <ul>
+        <li>Supabase Inc. — 데이터 보관</li>
+        <li>Google — 로그인(Google 연동), 폰 알림(Firebase Cloud Messaging)</li>
+      </ul>
+      <h2>4. 지우기와 문의</h2>
+      <p>게임의 플레이어 화면에서 [계정 삭제]를 누르거나 위 문의 주소로 요청하면 서버의 모든 기록을 지웁니다. 폰 알림은 폰 설정에서 언제든 끌 수 있습니다. 만 14세 미만은 보호자의 동의를 받고 이용해 주세요.</p>
+      <h2>5. 바뀔 때</h2>
+      <p>이 방침이 바뀌면 이 페이지와 게임 안에서 알립니다.</p>
+    </div>
+  </section>
+  <section data-l="en" lang="en" data-title="Privacy Policy · Reverse Kingdoms" hidden>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p>Effective date: <span class="date">To be announced</span><br>
+         Operator: TeamJ<br>
+         Contact: <span class="mail">To be announced</span></p>
+      <h2>1. Information we collect</h2>
+      <table>
+        <tr><th>Information</th><th>When</th><th>Why</th></tr>
+        <tr><td>Guest account ID (a randomly generated value)</td><td>When you first run the game</td><td>Saves, rankings and friends</td></tr>
+        <tr><td>Your Google account's unique ID and email address</td><td>Only if you choose to link Google</td><td>To use the same save on other devices</td></tr>
+        <tr><td>Player name (chosen by you)</td><td>When you set your name</td><td>Shown in rankings and to opponents</td></tr>
+        <tr><td>Game records (campaign progress, decks, ranking score, match record, friend list)</td><td>While you play</td><td>Saves and rankings</td></tr>
+        <tr><td>Push notification address (token) and game language</td><td>When you allow notifications and log in</td><td>To notify you of friend requests and acceptances</td></tr>
+        <tr><td>Your device's local network address</td><td>During same-Wi-Fi battles</td><td>To connect the two devices (not stored on our server)</td></tr>
+      </table>
+      <p>We do not collect your real name, phone number, location, contacts or photos. There are no ads or payments.</p>
+      <h2>2. Where and how long we keep it</h2>
+      <p>Data is kept on Supabase (cloud database) servers. It is deleted immediately when you delete your account. When you log out, that phone's notification address is deleted.</p>
+      <h2>3. Sharing with others</h2>
+      <p>We do not give your information to other people or companies unless required by law. Services that process data for us:</p>
+      <ul>
+        <li>Supabase Inc. — data storage</li>
+        <li>Google — login (Google linking) and push notifications (Firebase Cloud Messaging)</li>
+      </ul>
+      <h2>4. Deletion and contact</h2>
+      <p>Press [Delete Account] on the player screen in the game, or send a request to the contact address above, and we will delete all your records from the server. You can turn off notifications at any time in your phone settings. If you are under 14, please get consent from a parent or guardian before using the game.</p>
+      <h2>5. Changes</h2>
+      <p>If this policy changes, we will announce it on this page and in the game.</p>
+      <p class="small">This is a translation. If it differs from the Korean version, the Korean version applies.</p>
+    </div>
+  </section>
+  <section data-l="zh_CN" lang="zh-CN" data-title="隐私政策 · Reverse Kingdoms" hidden>
+    <div class="card">
+      <h1>隐私政策</h1>
+      <p>生效日期：<span class="date">待公布</span><br>
+         运营者：TeamJ<br>
+         联系方式：<span class="mail">待公布</span></p>
+      <h2>1. 我们收集的信息</h2>
+      <table>
+        <tr><th>信息</th><th>何时</th><th>用途</th></tr>
+        <tr><td>游客账号编号（随机生成）</td><td>首次运行游戏时</td><td>存档、排行榜和好友功能</td></tr>
+        <tr><td>Google 账号的唯一编号和邮箱</td><td>仅在选择绑定 Google 时</td><td>在其他设备上使用同一存档</td></tr>
+        <tr><td>玩家名称（由您自行设定）</td><td>设定名称时</td><td>显示在排行榜上并展示给对手</td></tr>
+        <tr><td>游戏记录（战役进度、卡组、排行分数、战绩、好友列表）</td><td>进行游戏时</td><td>存档和排行榜</td></tr>
+        <tr><td>手机通知地址（令牌）和游戏语言</td><td>允许通知并登录时</td><td>发送好友申请和接受的通知</td></tr>
+        <tr><td>设备的局域网地址</td><td>进行同一 Wi-Fi 对战时</td><td>连接两台设备（不保存到服务器）</td></tr>
+      </table>
+      <p>我们不收集真实姓名、电话号码、位置、通讯录或照片。游戏没有广告和付费内容。</p>
+      <h2>2. 保存地点与期限</h2>
+      <p>数据保存在 Supabase（云数据库）服务器上。删除账号后会立即删除。退出登录时，会删除该手机的通知地址。</p>
+      <h2>3. 向他人提供的信息</h2>
+      <p>除法律要求外，我们不会向其他人或公司提供您的信息。受托处理数据的服务：</p>
+      <ul>
+        <li>Supabase Inc. — 数据存储</li>
+        <li>Google — 登录（绑定 Google）和手机通知（Firebase Cloud Messaging）</li>
+      </ul>
+      <h2>4. 删除与联系</h2>
+      <p>在游戏的玩家界面点击[删除账号]，或通过上方联系方式提出请求，我们将删除服务器上的全部记录。您可以随时在手机设置中关闭通知。未满 14 周岁的用户请在监护人同意后使用。</p>
+      <h2>5. 政策变更</h2>
+      <p>本政策如有变更，将在本页面和游戏内通知。</p>
+      <p class="small">本文为译文。如与韩文版有差异，以韩文版为准。</p>
+    </div>
+  </section>
+  <section data-l="zh_TW" lang="zh-TW" data-title="隱私權政策 · Reverse Kingdoms" hidden>
+    <div class="card">
+      <h1>隱私權政策</h1>
+      <p>生效日期：<span class="date">待公布</span><br>
+         營運者：TeamJ<br>
+         聯絡方式：<span class="mail">待公布</span></p>
+      <h2>1. 我們蒐集的資訊</h2>
+      <table>
+        <tr><th>資訊</th><th>何時</th><th>用途</th></tr>
+        <tr><td>訪客帳號編號（隨機產生）</td><td>首次執行遊戲時</td><td>存檔、排行榜和好友功能</td></tr>
+        <tr><td>Google 帳號的唯一編號和電子郵件</td><td>僅在選擇綁定 Google 時</td><td>在其他裝置上使用同一存檔</td></tr>
+        <tr><td>玩家名稱（由您自行設定）</td><td>設定名稱時</td><td>顯示在排行榜上並讓對手看到</td></tr>
+        <tr><td>遊戲紀錄（戰役進度、牌組、排行分數、戰績、好友名單）</td><td>進行遊戲時</td><td>存檔和排行榜</td></tr>
+        <tr><td>手機通知位址（權杖）和遊戲語言</td><td>允許通知並登入時</td><td>傳送好友申請和接受的通知</td></tr>
+        <tr><td>裝置的區域網路位址</td><td>進行同一 Wi-Fi 對戰時</td><td>連接兩台裝置（不儲存到伺服器）</td></tr>
+      </table>
+      <p>我們不蒐集真實姓名、電話號碼、位置、通訊錄或照片。遊戲沒有廣告和付費內容。</p>
+      <h2>2. 保存地點與期限</h2>
+      <p>資料保存在 Supabase（雲端資料庫）伺服器上。刪除帳號後會立即刪除。登出時，會刪除該手機的通知位址。</p>
+      <h2>3. 提供給他人的資訊</h2>
+      <p>除法律要求外，我們不會將您的資訊提供給其他人或公司。受託處理資料的服務：</p>
+      <ul>
+        <li>Supabase Inc. — 資料儲存</li>
+        <li>Google — 登入（綁定 Google）和手機通知（Firebase Cloud Messaging）</li>
+      </ul>
+      <h2>4. 刪除與聯絡</h2>
+      <p>在遊戲的玩家畫面點選[刪除帳號]，或透過上方聯絡方式提出要求，我們將刪除伺服器上的所有紀錄。您可以隨時在手機設定中關閉通知。未滿 14 歲的使用者請在監護人同意後使用。</p>
+      <h2>5. 政策變更</h2>
+      <p>本政策如有變更，將在本頁面和遊戲內通知。</p>
+      <p class="small">本文為譯文。如與韓文版有差異，以韓文版為準。</p>
+    </div>
+  </section>
+  <section data-l="ja" lang="ja" data-title="プライバシーポリシー · Reverse Kingdoms" hidden>
+    <div class="card">
+      <h1>プライバシーポリシー</h1>
+      <p>施行日：<span class="date">準備中</span><br>
+         運営者：TeamJ<br>
+         お問い合わせ：<span class="mail">準備中</span></p>
+      <h2>1. 収集する情報</h2>
+      <table>
+        <tr><th>情報</th><th>いつ</th><th>目的</th></tr>
+        <tr><td>ゲストアカウント番号（ランダムに生成した値）</td><td>初めて起動したとき</td><td>セーブ、ランキング、フレンド機能</td></tr>
+        <tr><td>Googleアカウントの固有番号とメールアドレス</td><td>Google連携を選んだときのみ</td><td>別の端末でも同じセーブを使うため</td></tr>
+        <tr><td>プレイヤー名（ご自身で決めた名前）</td><td>名前を決めたとき</td><td>ランキングと対戦相手に表示</td></tr>
+        <tr><td>ゲームの記録（キャンペーンの進行、デッキ、ランキングの点数、戦績、フレンドリスト）</td><td>ゲームをプレイするとき</td><td>セーブとランキング</td></tr>
+        <tr><td>スマホの通知用アドレス（トークン）とゲームの言語</td><td>通知を許可してログインしたとき</td><td>フレンド申請・承認の通知を送るため</td></tr>
+        <tr><td>端末のローカルネットワークアドレス</td><td>同じWi-Fiで対戦するとき</td><td>2台の端末をつなぐため（サーバーには保存しません）</td></tr>
+      </table>
+      <p>本名、電話番号、位置情報、連絡先、写真は収集しません。広告と課金はありません。</p>
+      <h2>2. 保管場所と期間</h2>
+      <p>Supabase（クラウドデータベース）のサーバーに保管します。アカウントを削除すると、すぐに消去します。ログアウトすると、その端末の通知用アドレスを消去します。</p>
+      <h2>3. 第三者への提供</h2>
+      <p>法律に基づく要請を除き、他の人や会社に提供しません。処理を委託しているサービス：</p>
+      <ul>
+        <li>Supabase Inc. — データの保管</li>
+        <li>Google — ログイン（Google連携）、スマホの通知（Firebase Cloud Messaging）</li>
+      </ul>
+      <h2>4. 削除とお問い合わせ</h2>
+      <p>ゲームのプレイヤー画面で［アカウント削除］を押すか、上記のお問い合わせ先にご連絡いただければ、サーバー上のすべての記録を削除します。通知はスマホの設定でいつでもオフにできます。14歳未満の方は、保護者の同意を得てご利用ください。</p>
+      <h2>5. 変更について</h2>
+      <p>このポリシーを変更する場合は、このページとゲーム内でお知らせします。</p>
+      <p class="small">本ページは翻訳です。韓国語版と内容が異なる場合は、韓国語版が優先されます。</p>
+    </div>
+  </section>
   <footer>© TeamJ · Reverse Kingdoms</footer>
 </main>
+<script src="lang.js"></script>
+<script>
+// 시행일과 문의 이메일은 여기만 채우면 다섯 언어에 모두 들어감 (비우면 "준비 중"). 예: "2027-01-15"
+const DATE = "";
+const MAIL = "";
+if (DATE) document.querySelectorAll(".date").forEach((x) => { x.textContent = DATE; });
+if (MAIL) document.querySelectorAll(".mail").forEach((x) => { x.textContent = MAIL; });
+</script>
 </body>
 </html>

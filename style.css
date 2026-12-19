@@ -30,3 +30,10 @@ th { background: #2f2642; color: #ffd870; }
 .langs { text-align: center; font-size: 15px; margin-top: 24px; }
 .langs a { margin: 0 6px; }
 footer { text-align: center; font-size: 14px; color: #8a84a0; margin-top: 40px; }
+[hidden] { display: none !important; }
+#langs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 18px; }
+#langs button {
+  font: inherit; font-size: 16px; padding: 8px 12px; cursor: pointer;
+  color: #ece6f6; background: #2f2642; border: 2px solid #4a3f62; border-radius: 6px;
+}
+#langs button[aria-pressed="true"] { color: #ffd870; border-color: #c99a3c; }

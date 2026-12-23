@@ -24,10 +24,14 @@
         <tr><td>Google 계정의 고유 번호와 이메일</td><td>Google 연동을 고를 때만</td><td>다른 기기에서도 같은 세이브를 쓰기 위해</td></tr>
         <tr><td>플레이어 이름 (직접 정한 이름)</td><td>이름을 정할 때</td><td>랭킹과 대전 상대에게 보여 줌</td></tr>
         <tr><td>게임 기록 (캠페인 진행, 덱, 랭킹 점수, 전적, 친구 목록)</td><td>게임을 할 때</td><td>세이브와 랭킹</td></tr>
-        <tr><td>폰 알림 주소(토큰)와 게임 언어</td><td>알림을 허락하고 로그인할 때</td><td>친구 신청·수락 알림을 보내기 위해</td></tr>
+        <tr><td>폰 알림 주소(토큰)와 게임 언어</td><td>알림을 허락하고 로그인할 때</td><td>친구 신청·수락, 대전 신청 알림을 보내기 위해</td></tr>
         <tr><td>같은 와이파이 대전 때 기기의 내부 주소</td><td>같은 와이파이 대전을 할 때</td><td>두 기기를 잇기 위해 (서버에 저장하지 않음)</td></tr>
+        <tr><td>나라(국기) 선택</td><td>나라를 고를 때</td><td>랭킹과 대전 목록에 국기를 보여 줌</td></tr>
+        <tr><td>광고 ID와 기기 정보 (Google AdMob)</td><td>광고가 나올 때</td><td>광고를 보여 주고 광고 횟수를 세기 위해 (Google 이 처리)</td></tr>
+        <tr><td>구매 기록 (광고 제거를 샀는지)</td><td>광고 제거를 사거나 복원할 때</td><td>광고를 끄기 위해. 결제 정보(카드 등)는 Google Play 가 처리하며 우리는 받지 않음</td></tr>
+        <tr><td>이름 신고 기록</td><td>다른 플레이어의 이름을 신고할 때</td><td>나쁜 이름을 바꾸게 하기 위해</td></tr>
       </table>
-      <p>실명, 전화번호, 위치, 연락처, 사진은 모으지 않습니다. 광고와 결제는 없습니다.</p>
+      <p>실명, 전화번호, 위치, 연락처, 사진은 모으지 않습니다. 게임에는 전면 광고와 "광고 제거" 인앱 구매가 있습니다. 유럽 등에서는 처음에 광고 개인정보 동의를 묻습니다.</p>
       <h2>2. 보관하는 곳과 기간</h2>
       <p>Supabase(클라우드 데이터베이스) 서버에 보관합니다. 계정을 지우면 바로 삭제합니다. 로그아웃하면 그 폰의 알림 주소를 지웁니다.</p>
       <h2>3. 다른 곳에 주는 정보</h2>
@@ -35,6 +39,7 @@
       <ul>
         <li>Supabase Inc. — 데이터 보관</li>
         <li>Google — 로그인(Google 연동), 폰 알림(Firebase Cloud Messaging)</li>
+        <li>Google — 광고(AdMob), 결제(Google Play 결제)</li>
       </ul>
       <h2>4. 지우기와 문의</h2>
       <p>게임의 플레이어 화면에서 [계정 삭제]를 누르거나 위 문의 주소로 요청하면 서버의 모든 기록을 지웁니다. 폰 알림은 폰 설정에서 언제든 끌 수 있습니다. 만 14세 미만은 보호자의 동의를 받고 이용해 주세요.</p>
@@ -55,10 +60,14 @@
         <tr><td>Your Google account's unique ID and email address</td><td>Only if you choose to link Google</td><td>To use the same save on other devices</td></tr>
         <tr><td>Player name (chosen by you)</td><td>When you set your name</td><td>Shown in rankings and to opponents</td></tr>
         <tr><td>Game records (campaign progress, decks, ranking score, match record, friend list)</td><td>While you play</td><td>Saves and rankings</td></tr>
-        <tr><td>Push notification address (token) and game language</td><td>When you allow notifications and log in</td><td>To notify you of friend requests and acceptances</td></tr>
+        <tr><td>Push notification address (token) and game language</td><td>When you allow notifications and log in</td><td>To notify you of friend requests, acceptances and battle challenges</td></tr>
         <tr><td>Your device's local network address</td><td>During same-Wi-Fi battles</td><td>To connect the two devices (not stored on our server)</td></tr>
+        <tr><td>Your country (flag) choice</td><td>When you choose a country</td><td>To show your flag in rankings and battle lists</td></tr>
+        <tr><td>Advertising ID and device information (Google AdMob)</td><td>When ads are shown</td><td>To show ads and count ad impressions (processed by Google)</td></tr>
+        <tr><td>Purchase record (whether you bought Remove Ads)</td><td>When you buy or restore Remove Ads</td><td>To turn ads off. Payment details (cards etc.) are handled by Google Play; we never receive them</td></tr>
+        <tr><td>Name reports</td><td>When you report another player's name</td><td>To have offensive names changed</td></tr>
       </table>
-      <p>We do not collect your real name, phone number, location, contacts or photos. There are no ads or payments.</p>
+      <p>We do not collect your real name, phone number, location, contacts or photos. The game shows full-screen ads and offers a "Remove Ads" in-app purchase. In some regions (such as Europe) you are asked for ad privacy consent first.</p>
       <h2>2. Where and how long we keep it</h2>
       <p>Data is kept on Supabase (cloud database) servers. It is deleted immediately when you delete your account. When you log out, that phone's notification address is deleted.</p>
       <h2>3. Sharing with others</h2>
@@ -66,6 +75,7 @@
       <ul>
         <li>Supabase Inc. — data storage</li>
         <li>Google — login (Google linking) and push notifications (Firebase Cloud Messaging)</li>
+        <li>Google — ads (AdMob) and payments (Google Play Billing)</li>
       </ul>
       <h2>4. Deletion and contact</h2>
       <p>Press [Delete Account] on the player screen in the game, or send a request to the contact address above, and we will delete all your records from the server. You can turn off notifications at any time in your phone settings. If you are under 14, please get consent from a parent or guardian before using the game.</p>
@@ -87,10 +97,14 @@
         <tr><td>Google 账号的唯一编号和邮箱</td><td>仅在选择绑定 Google 时</td><td>在其他设备上使用同一存档</td></tr>
         <tr><td>玩家名称（由您自行设定）</td><td>设定名称时</td><td>显示在排行榜上并展示给对手</td></tr>
         <tr><td>游戏记录（战役进度、卡组、排行分数、战绩、好友列表）</td><td>进行游戏时</td><td>存档和排行榜</td></tr>
-        <tr><td>手机通知地址（令牌）和游戏语言</td><td>允许通知并登录时</td><td>发送好友申请和接受的通知</td></tr>
+        <tr><td>手机通知地址（令牌）和游戏语言</td><td>允许通知并登录时</td><td>发送好友申请、接受和对战申请的通知</td></tr>
         <tr><td>设备的局域网地址</td><td>进行同一 Wi-Fi 对战时</td><td>连接两台设备（不保存到服务器）</td></tr>
+        <tr><td>所选国家（国旗）</td><td>选择国家时</td><td>在排行榜和对战列表中显示国旗</td></tr>
+        <tr><td>广告 ID 和设备信息（Google AdMob）</td><td>显示广告时</td><td>显示广告并统计广告次数（由 Google 处理）</td></tr>
+        <tr><td>购买记录（是否购买了移除广告）</td><td>购买或恢复移除广告时</td><td>用于关闭广告。付款信息（银行卡等）由 Google Play 处理，我们不会收到</td></tr>
+        <tr><td>名称举报记录</td><td>举报其他玩家的名称时</td><td>要求更改不良名称</td></tr>
       </table>
-      <p>我们不收集真实姓名、电话号码、位置、通讯录或照片。游戏没有广告和付费内容。</p>
+      <p>我们不收集真实姓名、电话号码、位置、通讯录或照片。游戏含有全屏广告和“移除广告”应用内购买。在欧洲等地区，首次会请求广告隐私同意。</p>
       <h2>2. 保存地点与期限</h2>
       <p>数据保存在 Supabase（云数据库）服务器上。删除账号后会立即删除。退出登录时，会删除该手机的通知地址。</p>
       <h2>3. 向他人提供的信息</h2>
@@ -98,6 +112,7 @@
       <ul>
         <li>Supabase Inc. — 数据存储</li>
         <li>Google — 登录（绑定 Google）和手机通知（Firebase Cloud Messaging）</li>
+        <li>Google — 广告（AdMob）、付款（Google Play 结算）</li>
       </ul>
       <h2>4. 删除与联系</h2>
       <p>在游戏的玩家界面点击[删除账号]，或通过上方联系方式提出请求，我们将删除服务器上的全部记录。您可以随时在手机设置中关闭通知。未满 14 周岁的用户请在监护人同意后使用。</p>
@@ -119,10 +134,14 @@
         <tr><td>Google 帳號的唯一編號和電子郵件</td><td>僅在選擇綁定 Google 時</td><td>在其他裝置上使用同一存檔</td></tr>
         <tr><td>玩家名稱（由您自行設定）</td><td>設定名稱時</td><td>顯示在排行榜上並讓對手看到</td></tr>
         <tr><td>遊戲紀錄（戰役進度、牌組、排行分數、戰績、好友名單）</td><td>進行遊戲時</td><td>存檔和排行榜</td></tr>
-        <tr><td>手機通知位址（權杖）和遊戲語言</td><td>允許通知並登入時</td><td>傳送好友申請和接受的通知</td></tr>
+        <tr><td>手機通知位址（權杖）和遊戲語言</td><td>允許通知並登入時</td><td>傳送好友申請、接受和對戰申請的通知</td></tr>
         <tr><td>裝置的區域網路位址</td><td>進行同一 Wi-Fi 對戰時</td><td>連接兩台裝置（不儲存到伺服器）</td></tr>
+        <tr><td>所選國家（國旗）</td><td>選擇國家時</td><td>在排行榜和對戰列表中顯示國旗</td></tr>
+        <tr><td>廣告 ID 和裝置資訊（Google AdMob）</td><td>顯示廣告時</td><td>顯示廣告並計算廣告次數（由 Google 處理）</td></tr>
+        <tr><td>購買記錄（是否購買了移除廣告）</td><td>購買或恢復移除廣告時</td><td>用於關閉廣告。付款資訊（信用卡等）由 Google Play 處理，我們不會收到</td></tr>
+        <tr><td>名稱檢舉記錄</td><td>檢舉其他玩家的名稱時</td><td>要求更改不當名稱</td></tr>
       </table>
-      <p>我們不蒐集真實姓名、電話號碼、位置、通訊錄或照片。遊戲沒有廣告和付費內容。</p>
+      <p>我們不蒐集真實姓名、電話號碼、位置、通訊錄或照片。遊戲含有全螢幕廣告和「移除廣告」應用程式內購買。在歐洲等地區，首次會請求廣告隱私同意。</p>
       <h2>2. 保存地點與期限</h2>
       <p>資料保存在 Supabase（雲端資料庫）伺服器上。刪除帳號後會立即刪除。登出時，會刪除該手機的通知位址。</p>
       <h2>3. 提供給他人的資訊</h2>
@@ -130,6 +149,7 @@
       <ul>
         <li>Supabase Inc. — 資料儲存</li>
         <li>Google — 登入（綁定 Google）和手機通知（Firebase Cloud Messaging）</li>
+        <li>Google — 廣告（AdMob）、付款（Google Play 結帳）</li>
       </ul>
       <h2>4. 刪除與聯絡</h2>
       <p>在遊戲的玩家畫面點選[刪除帳號]，或透過上方聯絡方式提出要求，我們將刪除伺服器上的所有紀錄。您可以隨時在手機設定中關閉通知。未滿 14 歲的使用者請在監護人同意後使用。</p>
@@ -151,10 +171,14 @@
         <tr><td>Googleアカウントの固有番号とメールアドレス</td><td>Google連携を選んだときのみ</td><td>別の端末でも同じセーブを使うため</td></tr>
         <tr><td>プレイヤー名（ご自身で決めた名前）</td><td>名前を決めたとき</td><td>ランキングと対戦相手に表示</td></tr>
         <tr><td>ゲームの記録（キャンペーンの進行、デッキ、ランキングの点数、戦績、フレンドリスト）</td><td>ゲームをプレイするとき</td><td>セーブとランキング</td></tr>
-        <tr><td>スマホの通知用アドレス（トークン）とゲームの言語</td><td>通知を許可してログインしたとき</td><td>フレンド申請・承認の通知を送るため</td></tr>
+        <tr><td>スマホの通知用アドレス（トークン）とゲームの言語</td><td>通知を許可してログインしたとき</td><td>フレンド申請・承認、対戦の申し込みの通知を送るため</td></tr>
         <tr><td>端末のローカルネットワークアドレス</td><td>同じWi-Fiで対戦するとき</td><td>2台の端末をつなぐため（サーバーには保存しません）</td></tr>
+        <tr><td>選んだ国（国旗）</td><td>国を選んだとき</td><td>ランキングや対戦リストに国旗を表示するため</td></tr>
+        <tr><td>広告IDと端末情報（Google AdMob）</td><td>広告を表示するとき</td><td>広告の表示と回数の計測のため（Googleが処理）</td></tr>
+        <tr><td>購入記録（広告削除を購入したか）</td><td>広告削除を購入・復元したとき</td><td>広告を止めるため。支払い情報（カードなど）はGoogle Playが処理し、私たちは受け取りません</td></tr>
+        <tr><td>名前の通報記録</td><td>他のプレイヤーの名前を通報したとき</td><td>不適切な名前を変更してもらうため</td></tr>
       </table>
-      <p>本名、電話番号、位置情報、連絡先、写真は収集しません。広告と課金はありません。</p>
+      <p>本名、電話番号、位置情報、連絡先、写真は収集しません。ゲームには全画面広告と「広告削除」のアプリ内購入があります。ヨーロッパなどの地域では、最初に広告のプライバシー同意を求めます。</p>
       <h2>2. 保管場所と期間</h2>
       <p>Supabase（クラウドデータベース）のサーバーに保管します。アカウントを削除すると、すぐに消去します。ログアウトすると、その端末の通知用アドレスを消去します。</p>
       <h2>3. 第三者への提供</h2>
@@ -162,6 +186,7 @@
       <ul>
         <li>Supabase Inc. — データの保管</li>
         <li>Google — ログイン（Google連携）、スマホの通知（Firebase Cloud Messaging）</li>
+        <li>Google — 広告（AdMob）、決済（Google Play 課金）</li>
       </ul>
       <h2>4. 削除とお問い合わせ</h2>
       <p>ゲームのプレイヤー画面で［アカウント削除］を押すか、上記のお問い合わせ先にご連絡いただければ、サーバー上のすべての記録を削除します。通知はスマホの設定でいつでもオフにできます。14歳未満の方は、保護者の同意を得てご利用ください。</p>
